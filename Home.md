@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+### <!DOCTYPE html>
 <html>
 <head>
 <title>초대장</title>
@@ -14,7 +14,7 @@ fieldset { color:blue; }
 <h3>▶초대장◀</h3>
 <hr>
 당신을 전정민 집들이에 초대합니다! <br>
-☞<audio src="./media/영웅.mp3" controls autoplay loop>브라우저가 audio태그를 지원하지 않습니다.</audio><br>
+☞<audio src="media/영웅.mp3" controls autoplay loop>브라우저가 audio태그를 지원하지 않습니다.</audio><br>
 <img src="./media/정민.jpg"><img src="./media/기숙사아가들.png">
 <fieldset>
 이름 : 전정민<br>
